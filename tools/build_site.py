@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""國文語文學習平台｜靜態網站產生器
+"""閱讀素養新試解｜靜態網站產生器
 讀取 ../dayNN/dayNN_data.py（學生版內容），輸出到 site/docs/（GitHub Pages 發布來源）。
 只輸出學生版：素材、圖（含出處）、題目與選項；答案只放「正確選項字母」，教師版六欄詳解一律不輸出。
 
@@ -13,8 +13,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(HERE)                      # .../site
 ROOT = os.path.dirname(SITE)                      # .../reading-platform
 OUT = os.path.join(SITE, 'docs')
-SITE_TITLE = '日日薪・一天一題刷出新視野'
-SITE_SUB = '國中會考日日薪｜國文語文學習平台'
+SITE_TITLE = '閱讀素養新試解'
+SITE_SUB = '每日 1 組閱讀題組＋1 題邏輯推理｜小五到國三'
+SITE_URL = 'https://cjs1359.github.io/reading-literacy-daily/'
 PERIOD = '試做期：2026/12/4–2027/1/3'
 GRADES = ['小五', '小六', '國一', '國二', '國三']
 esc = html.escape
@@ -202,6 +203,12 @@ def page(title, body, depth=0, desc='', cls=''):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc or SITE_SUB)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{esc(SITE_TITLE)}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc or SITE_SUB)}">
+<meta property="og:url" content="{SITE_URL}">
+<link rel="canonical" href="{SITE_URL}">
 <link rel="stylesheet" href="{pre}{CSS_REL}">
 </head><body class="{cls}">
 <header class="top"><a class="brand" href="{pre}index.html"><span class="logo">📚</span><span><b>{esc(SITE_TITLE)}</b><small>{esc(SITE_SUB)}</small></span></a></header>
