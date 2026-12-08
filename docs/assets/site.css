@@ -67,3 +67,6 @@ blockquote cite{display:block;text-align:right;font-style:normal;font-size:.8rem
 .res{font-weight:700}.res.ok{color:var(--ok)}.res.no{color:var(--bad)}.res.warn{color:var(--mute);font-weight:400}
 @media(max-width:720px){body{font-size:16px}.cards{grid-template-columns:1fr}.split{grid-template-columns:1fr}.hero h1{font-size:1.4rem}.item{padding:1rem}.fl{min-width:100%}}
 @media print{.top,.filters,.pn,.qbar,.jump,.foot{display:none}body{background:#fff}.item{box-shadow:none;border:0;padding:0}}
+
+.nowrap{white-space:nowrap}
+.qbar .chk{white-space:nowrap}

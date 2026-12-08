@@ -240,7 +240,7 @@ def build_index(days):
     chips = lambda key, items: ''.join(f'<button type="button" class="chip" data-key="{key}" data-val="{esc(v)}">{esc(v)}</button>' for v in items)
     h = f'''<main class="wrap">
 <section class="hero"><h1>{esc(SITE_TITLE)}</h1>
-<p>每天 1 組閱讀題組＋1 題邏輯推理，題材取自生活、新聞與公共資訊。選好年級再開始練習，作答後可以按「核對答案」。</p>
+<p>每天 1 組閱讀題組＋1 題邏輯推理，題材取自生活、新聞與公共資訊。選好年級再開始練習，作答後可以按<span class="nowrap">「核對答案」</span>。</p>
 <p class="period">{esc(PERIOD)}｜目前已上線 <b>{len(days)}</b> 天</p></section>
 <section class="filters" aria-label="篩選">
 <div class="frow"><span class="fl">年級</span><button type="button" class="chip on" data-key="grade" data-val="">全部</button>{chips('grade', allg)}</div>
