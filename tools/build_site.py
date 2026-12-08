@@ -213,7 +213,7 @@ def page(title, body, depth=0, desc='', cls=''):
 </head><body class="{cls}">
 <header class="top"><a class="brand" href="{pre}index.html"><span class="logo">📚</span><span><b>{esc(SITE_TITLE)}</b><small>{esc(SITE_SUB)}</small></span></a></header>
 {body}
-<footer class="foot"><p>{esc(PERIOD)}｜每天 1 組閱讀題組＋1 題邏輯推理，適合小五到國三。</p>
+<footer class="foot"><p><b>{esc(SITE_TITLE)}</b>｜{esc(PERIOD)}｜每天 1 組閱讀題組＋1 題邏輯推理，適合小五到國三。</p>
 <p>插圖凡 AI 生成者皆於圖下標示；資料圖皆依真實來源重繪，並附出處。本站為試做版，題目如有疑義，歡迎指正。</p></footer>
 <script src="{pre}{JS_REL}"></script>
 </body></html>'''
